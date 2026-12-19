@@ -3,4 +3,5 @@ Campus Events Team Notes (ACTS)
 A: Repository created successfully.
 We will add one short note each.
 
-B.B: Suggested campus events list with event name, date and venue.
+B: Suggested campus events list with event name, date and venue.
+C: Registration form needs a clear thank-you message.
