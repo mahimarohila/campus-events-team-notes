@@ -4,4 +4,7 @@ A: Repository created successfully.
 We will add one short note each.
 
 B: Suggested campus events list with event name, date and venue.
+
 C: Registration form needs a clear thank-you message.
+
+D: Event detail page should show date and venue together.
